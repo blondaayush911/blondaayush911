@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Aayush Lama
 
-<!--
-**blondaayush911/blondaayush911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer in progress, currently learning and building across:
 
-Here are some ideas to get you started:
+- **Web development** — JavaScript, React, Node
+- **Python & AI** — scripting, data, ML basics
+- **Mobile** — cross-platform apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Now:** sharpening fundamentals and shipping small projects
+
+**Open to:** collaboration, internships, junior roles
+
+*This profile is under construction — repos coming soon.*
